@@ -129,7 +129,7 @@ def _(mo):
     mo.md(r"""
     ### Verfahren
 
-    - Unüberwachtes Machine Learning
+    - Unüberwachtes machine learning
     - LDA (Latent Dirichlet Allocation)
 
     > "powerful, widely applicable, easy to use, and difficult to understand — a dangerous combination" (Weingart 2011)
@@ -156,8 +156,9 @@ def _(mo):
 
     - Tokenisierung
     - Stopwords
+    - Lemmatisierung?
     - NER?
-    - POS-tagging
+    - POS-tagging?
     """)
     return
 
