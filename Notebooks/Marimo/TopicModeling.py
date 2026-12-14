@@ -278,11 +278,12 @@ def _(mo):
 @app.cell
 def _(mo):
     mo.md(r"""
-    ## Transformer-basiert
+    ## Und nun: Transformer-basiert?
 
     [BERTopic](https://maartengr.github.io/BERTopic/index.html)
 
-    [Notebook](https://github.com/StabiBerlin/tooltuesday/blob/main/binder/BERTopic.ipynb)
+    [Notebook](https://github.com/StabiBerlin/tooltuesday/blob/main/Notebooks/BERTopic.ipynb)
+    > "Auch 20 Jahre nach der Einführung der Methode in den Geisteswissenschaften ist es weiterhin notwendig, methodologisch über Topic Modeling nachzudenken und den Ansatz reflektiert einzusetzen. [...] Auch im Zeitalter von LLMs ist es hilfreich, wenn reproduzierbare Resultate aus statistischen Methoden gewonnen werden, die jederzeit Imitation oder Reproduktion erlauben." (Möbus et al. 2026, §183)
     """)
     return
 
@@ -309,6 +310,9 @@ def _(mo):
     Shawn Graham, Scott Weingart, Ian Milligan: Getting Started with Topic Modeling and MALLET (2012) [html](https://programminghistorian.org/en/lessons/topic-modeling-and-mallet)
 
     Lisa M. Rhody: Topic Modeling and Figurative Language (2021) [html](https://journalofdigitalhumanities.org/2-1/topic-modeling-and-figurative-language-by-lisa-m-rhody/)
+
+    Möbus Dennis, Bayerschmidt Philipp, Hodel Tobias, Serif Ina: Topic Modeling für die Geschichtswissenschaft. *Zeitschrift für digitale Geisteswissenschaften / Working Papers* (2026), https://doi.org/10.17175/WP_2026B.
+
 
     Shadrova, Anna: Topic models do not model topics: epistemological remarks and steps towards best practices (2021) [html](https://jdmdh.episciences.org/8608)
 
